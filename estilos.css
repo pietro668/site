@@ -1,0 +1,92 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Cabeçalho */
+header {
+    background: #ff7b7b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+header h1 {
+    font-size: 2.5rem;
+}
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+header nav a:hover {
+    text-decoration: underline;
+}
+
+/* Banner */
+.banner {
+    background: url("https://i.imgur.com/6nI5UeX.jpg") center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    text-shadow: 2px 2px 5px black;
+}
+
+/* Produtos */
+.produtos {
+    padding: 50px 20px;
+    text-align: center;
+}
+.produtos h2 {
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #ff4c4c;
+}
+.grid {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background: #fff5f5;
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+.card h3 {
+    margin: 10px 0;
+    color: #d62828;
+}
+
+/* Contato */
+.contato {
+    background: #ffe6e6;
+    padding: 40px;
+    text-align: center;
+}
+.contato h2 {
+    color: #ff4c4c;
+}
+
+/* Rodapé */
+footer {
+    background: #d62828;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
